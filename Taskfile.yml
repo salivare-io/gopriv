@@ -1,0 +1,22 @@
+version: '3'
+
+tasks:
+  fmt:
+    desc: Format Go sources
+    cmds:
+      - gofmt -w ./cmd ./internal
+
+  test:
+    desc: Run tests
+    cmds:
+      - GOCACHE=/tmp/gocache go test ./...
+
+  lint:
+    desc: Run golangci-lint
+    cmds:
+      - GOCACHE=/tmp/gocache GOLANGCI_LINT_CACHE=/tmp/golangci-lint golangci-lint run
+
+  run:
+    desc: Run gopriv (pass args after --)
+    cmds:
+      - go run ./cmd/gopriv {{.CLI_ARGS}}

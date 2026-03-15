@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Go
+bin/
+*.exe
+*.exe~
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log

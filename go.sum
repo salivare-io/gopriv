@@ -1,0 +1,6 @@
+github.com/salivare-io/slogx v0.0.5 h1:bz8SzkgixK2IgiiQ9ZF0CTiBa0oFhg+4zUSSR3z7ves=
+github.com/salivare-io/slogx v0.0.5/go.mod h1:+iZTrnM/TH6oK2nhzNjTbkfjD23OrnBS8v1DEd4vKYk=
+github.com/salivare-io/slogx v0.0.6 h1:rPHOmXOamQRTgeEalTAlpx0eI5ZwmmOWB5IMOsZpWu0=
+github.com/salivare-io/slogx v0.0.6/go.mod h1:+iZTrnM/TH6oK2nhzNjTbkfjD23OrnBS8v1DEd4vKYk=
+github.com/salivare/pgx v1.0.4 h1:T2NFcMLIfvBVqrV5j4ljJx3n/1UBy6UuA5UD9Gsq/bA=
+github.com/salivare/pgx v1.0.4/go.mod h1:5n/xpIcC1GRS/UWFIhW2QlEekJhjyuJS6YxQbqYyq0A=
